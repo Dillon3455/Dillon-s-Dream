@@ -31,19 +31,21 @@ a {
 /* ===== SurviPlex Devlog Theme — белый фон + тёмно-багровая «молния» ===== */
 .surviplex-theme {
 	color-scheme: light;
-	--sp-panel: #ffffff;
-	--sp-panel-soft: #fff6f7;
+	--sp-panel: #fdfbfc;
+	--sp-panel-soft: #fbf4f5;
 	--sp-red-deep: #6e0f1c;
 	--sp-red: #9b1226;
 	--sp-red-bright: #c8102e;
 	--sp-border: #f0c9cf;
 	--sp-text: #1a1a1a;
 	--sp-muted: #8b6d72;
-	background-color: #ffffff !important;
+	background-color: #f4eff0 !important;
 	background-image:
-		radial-gradient(140% 100% at 50% -20%, #ffffff 55%, #f6eef0 100%),
-		radial-gradient(90% 70% at 100% 100%, rgba(110, 15, 28, 0.12), transparent 62%),
-		radial-gradient(80% 60% at 0% 100%, rgba(110, 15, 28, 0.07), transparent 60%) !important;
+		radial-gradient(95% 80% at 100% 100%, rgba(110, 15, 28, 0.22), transparent 62%),
+		radial-gradient(90% 75% at 0% 100%, rgba(110, 15, 28, 0.16), transparent 60%),
+		radial-gradient(80% 65% at 100% 0%, rgba(110, 15, 28, 0.1), transparent 58%),
+		radial-gradient(85% 70% at 50% -15%, rgba(255, 255, 255, 0.85), transparent 62%),
+		linear-gradient(180deg, #f8f5f6 0%, #eee6e8 100%) !important;
 	background-attachment: fixed;
 	color: var(--sp-text) !important;
 }
@@ -96,13 +98,13 @@ a {
 }
 
 .surviplex-theme body > header a {
-	background-color: #ffffff !important;
+	background-color: #fbf5f6 !important;
 	color: #3a0a12 !important;
-	border: 1px solid rgba(255, 255, 255, 0.55);
+	border: 1px solid rgba(255, 255, 255, 0.45);
 }
 
 .surviplex-theme body > header a:hover {
-	background-color: #f7ecee !important;
+	background-color: #f3e9eb !important;
 	border-color: #ffffff;
 }
 
@@ -140,7 +142,7 @@ a {
 
 /* Article */
 .surviplex-theme article {
-	background-image: linear-gradient(160deg, #ffffff 0%, #fdf7f8 100%) !important;
+	background-image: linear-gradient(160deg, #fdfbfc 0%, #faf3f5 100%) !important;
 	border-color: var(--sp-border) !important;
 	box-shadow: 0 18px 40px rgba(110, 15, 28, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
@@ -250,7 +252,7 @@ a {
 
 /* Footer */
 .surviplex-theme footer {
-	background: linear-gradient(180deg, #fff6f7 0%, #ffffff 100%) !important;
+	background: linear-gradient(180deg, #fbf4f5 0%, #f7f0f1 100%) !important;
 	border-color: var(--sp-border) !important;
 }
 
@@ -261,7 +263,7 @@ a {
 
 /* Аудиоплеер темы */
 .surviplex-theme .surviplex-audio {
-	background-color: rgba(255, 255, 255, 0.94) !important;
+	background-color: rgba(253, 251, 252, 0.95) !important;
 	border: 1px solid var(--sp-border);
 	box-shadow: 0 10px 26px rgba(110, 15, 28, 0.14);
 }
@@ -426,7 +428,7 @@ a {
 }
 
 .surviplex-theme .article pre {
-	background: #fff6f7 !important;
+	background: #faf3f5 !important;
 	border-color: #f0c9cf !important;
 }
 
@@ -444,7 +446,7 @@ a {
 }
 
 .surviplex-theme .article table th {
-	background: #fff1f3 !important;
+	background: #f8ecee !important;
 	color: #1a1a1a !important;
 }
 

@@ -250,15 +250,17 @@ a {
 	color: var(--sp-red) !important;
 }
 
-/* Footer */
+/* Footer — как верхняя панель */
 .surviplex-theme footer {
-	background: linear-gradient(180deg, #fbf4f5 0%, #f7f0f1 100%) !important;
-	border-color: var(--sp-border) !important;
+	background: linear-gradient(180deg, #6e0f1c 0%, #2a0509 100%) !important;
+	border-color: rgba(255, 90, 110, 0.25) !important;
+	box-shadow: 0 -2px 18px rgba(110, 15, 28, 0.18), inset 0 1px 0 rgba(255, 90, 110, 0.22);
+	animation: sp-lightning-footer 7.5s infinite steps(1);
 }
 
 .surviplex-theme footer p,
 .surviplex-theme footer a {
-	color: #7c6267 !important;
+	color: #f0dadd !important;
 }
 
 /* Аудиоплеер темы */
@@ -581,6 +583,30 @@ a {
 	}
 }
 
+/* Молния на нижней панели — зеркально верхней */
+@keyframes sp-lightning-footer {
+	0%, 72%, 76%, 79%, 100% {
+		box-shadow: 0 -2px 18px rgba(225, 29, 60, 0.14), inset 0 1px 0 rgba(255, 90, 110, 0.22);
+		filter: brightness(1);
+	}
+	73% {
+		box-shadow: 0 -2px 44px 8px rgba(255, 60, 90, 0.55), inset 0 1px 0 rgba(255, 140, 150, 0.8);
+		filter: brightness(1.35);
+	}
+	74% {
+		box-shadow: 0 -2px 18px rgba(225, 29, 60, 0.14), inset 0 1px 0 rgba(255, 90, 110, 0.22);
+		filter: brightness(1);
+	}
+	77% {
+		box-shadow: 0 -2px 36px 6px rgba(255, 80, 100, 0.45), inset 0 1px 0 rgba(255, 120, 130, 0.7);
+		filter: brightness(1.2);
+	}
+	78% {
+		box-shadow: 0 -2px 18px rgba(225, 29, 60, 0.14), inset 0 1px 0 rgba(255, 90, 110, 0.22);
+		filter: brightness(1);
+	}
+}
+
 /* Молния в заголовке статьи — вспышка текста */
 @keyframes sp-lightning-title {
 	0%, 70%, 74%, 100% { text-shadow: none; }
@@ -597,6 +623,7 @@ a {
 	}
 	.surviplex-theme body::before,
 	.surviplex-theme body > header,
+	.surviplex-theme footer,
 	.surviplex-theme article h1 {
 		animation: none !important;
 	}

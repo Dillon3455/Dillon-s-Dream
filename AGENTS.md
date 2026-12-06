@@ -8,6 +8,10 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Git
+
+Autopush is allowed: after completing changes, commit and push to `origin/main` without extra confirmation.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build

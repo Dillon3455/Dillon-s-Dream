@@ -28,24 +28,22 @@ a {
 	color: inherit;
 }
 
-/* ===== SurviPlex Devlog Theme — тёмный градиент + багровая «молния» ===== */
+/* ===== SurviPlex Devlog Theme — белый фон + тёмно-багровая «молния» ===== */
 .surviplex-theme {
-	color-scheme: dark;
-	--sp-bg-0: #070406;
-	--sp-bg-1: #120709;
-	--sp-panel: rgba(24, 11, 14, 0.82);
-	--sp-panel-strong: rgba(18, 8, 10, 0.92);
+	color-scheme: light;
+	--sp-panel: #ffffff;
+	--sp-panel-soft: #fff6f7;
 	--sp-red-deep: #6e0f1c;
 	--sp-red: #9b1226;
-	--sp-red-bright: #e11d3c;
-	--sp-border: rgba(155, 18, 38, 0.35);
-	--sp-text: #f3e9ea;
-	--sp-muted: #bda6aa;
-	background-color: var(--sp-bg-0) !important;
+	--sp-red-bright: #c8102e;
+	--sp-border: #f0c9cf;
+	--sp-text: #1a1a1a;
+	--sp-muted: #8b6d72;
+	background-color: #ffffff !important;
 	background-image:
-		radial-gradient(120% 80% at 50% -10%, rgba(155, 18, 38, 0.38), transparent 60%),
-		radial-gradient(90% 70% at 100% 100%, rgba(110, 15, 28, 0.3), transparent 65%),
-		linear-gradient(180deg, #070406 0%, #120709 45%, #070406 100%) !important;
+		radial-gradient(140% 100% at 50% -20%, #ffffff 55%, #f6eef0 100%),
+		radial-gradient(90% 70% at 100% 100%, rgba(110, 15, 28, 0.12), transparent 62%),
+		radial-gradient(80% 60% at 0% 100%, rgba(110, 15, 28, 0.07), transparent 60%) !important;
 	background-attachment: fixed;
 	color: var(--sp-text) !important;
 }
@@ -56,7 +54,7 @@ a {
 	color: var(--sp-text) !important;
 }
 
-/* Пыль в воздухе — медленно плывущий слой поверх градиента */
+/* Пыль в воздухе — медленно плывущий слой поверх фона */
 .surviplex-theme body::before {
 	content: "";
 	position: fixed;
@@ -64,23 +62,23 @@ a {
 	z-index: 0;
 	pointer-events: none;
 	background-image:
-		radial-gradient(circle at 12% 22%, rgba(255, 214, 214, 0.7) 0 0.8px, transparent 1.5px),
-		radial-gradient(circle at 68% 15%, rgba(255, 200, 205, 0.55) 0 0.8px, transparent 1.5px),
-		radial-gradient(circle at 83% 62%, rgba(255, 225, 225, 0.6) 0 1px, transparent 1.8px),
-		radial-gradient(circle at 34% 78%, rgba(255, 190, 195, 0.45) 0 0.8px, transparent 1.5px),
-		radial-gradient(circle at 52% 45%, rgba(255, 230, 230, 0.5) 0 0.7px, transparent 1.4px),
-		radial-gradient(circle at 25% 12%, rgba(255, 210, 210, 0.5) 0 1px, transparent 1.8px),
-		radial-gradient(circle at 88% 35%, rgba(255, 195, 200, 0.45) 0 0.9px, transparent 1.6px),
-		radial-gradient(circle at 40% 60%, rgba(255, 220, 220, 0.4) 0 0.8px, transparent 1.5px),
-		radial-gradient(circle at 10% 85%, rgba(255, 205, 205, 0.5) 0 1px, transparent 1.8px),
-		radial-gradient(circle at 72% 90%, rgba(255, 215, 215, 0.4) 0 0.7px, transparent 1.4px);
+		radial-gradient(circle at 12% 22%, rgba(110, 15, 28, 0.45) 0 0.8px, transparent 1.5px),
+		radial-gradient(circle at 68% 15%, rgba(139, 109, 114, 0.4) 0 0.8px, transparent 1.5px),
+		radial-gradient(circle at 83% 62%, rgba(110, 15, 28, 0.35) 0 1px, transparent 1.8px),
+		radial-gradient(circle at 34% 78%, rgba(155, 18, 38, 0.3) 0 0.8px, transparent 1.5px),
+		radial-gradient(circle at 52% 45%, rgba(139, 109, 114, 0.35) 0 0.7px, transparent 1.4px),
+		radial-gradient(circle at 25% 12%, rgba(110, 15, 28, 0.35) 0 1px, transparent 1.8px),
+		radial-gradient(circle at 88% 35%, rgba(155, 18, 38, 0.3) 0 0.9px, transparent 1.6px),
+		radial-gradient(circle at 40% 60%, rgba(139, 109, 114, 0.3) 0 0.8px, transparent 1.5px),
+		radial-gradient(circle at 10% 85%, rgba(110, 15, 28, 0.35) 0 1px, transparent 1.8px),
+		radial-gradient(circle at 72% 90%, rgba(155, 18, 38, 0.28) 0 0.7px, transparent 1.4px);
 	background-size:
 		260px 260px, 260px 260px, 260px 260px, 260px 260px, 260px 260px,
 		380px 380px, 380px 380px, 380px 380px, 380px 380px, 380px 380px;
 	animation:
 		sp-dust-drift 80s linear infinite,
 		sp-dust-flicker 11s ease-in-out infinite;
-	opacity: 0.5;
+	opacity: 0.35;
 }
 
 .surviplex-theme body > main,
@@ -93,26 +91,26 @@ a {
 /* Header — тёмно-багровая панель, изредка вспыхивает как молния */
 .surviplex-theme body > header {
 	background: linear-gradient(180deg, #2a0509 0%, #6e0f1c 100%) !important;
-	box-shadow: 0 2px 18px rgba(225, 29, 60, 0.14), inset 0 -1px 0 rgba(255, 90, 110, 0.22);
+	box-shadow: 0 2px 18px rgba(110, 15, 28, 0.18), inset 0 -1px 0 rgba(255, 90, 110, 0.22);
 	animation: sp-lightning-header 7.5s infinite steps(1);
 }
 
 .surviplex-theme body > header a {
-	background-color: rgba(8, 3, 5, 0.55) !important;
-	color: #f5e9ea !important;
-	border: 1px solid rgba(225, 29, 60, 0.22);
+	background-color: #ffffff !important;
+	color: #3a0a12 !important;
+	border: 1px solid rgba(255, 255, 255, 0.55);
 }
 
 .surviplex-theme body > header a:hover {
-	background-color: rgba(110, 15, 28, 0.65) !important;
-	border-color: rgba(225, 29, 60, 0.5);
+	background-color: #f7ecee !important;
+	border-color: #ffffff;
 }
 
 .surviplex-theme body > header a svg {
-	filter: sepia(1) saturate(4) hue-rotate(330deg) brightness(1.05);
+	filter: sepia(1) saturate(5) hue-rotate(330deg) brightness(1.05);
 }
 
-/* Main area — прозрачный, чтобы был виден градиент и пыль */
+/* Main area — прозрачный, чтобы был виден фон и пыль */
 .surviplex-theme main {
 	background-color: transparent !important;
 }
@@ -125,7 +123,7 @@ a {
 }
 
 .surviplex-theme aside p.text-sky-300\/80 {
-	color: #e56b7d !important;
+	color: var(--sp-red) !important;
 }
 
 .surviplex-theme aside p.text-zinc-200 {
@@ -137,21 +135,21 @@ a {
 }
 
 .surviplex-theme aside a:hover {
-	color: #ff8a9a !important;
+	color: var(--sp-red) !important;
 }
 
 /* Article */
 .surviplex-theme article {
-	background-image: linear-gradient(160deg, rgba(32, 13, 17, 0.94), rgba(15, 6, 8, 0.96)) !important;
-	border-color: rgba(225, 29, 60, 0.18) !important;
-	box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 120, 135, 0.06);
+	background-image: linear-gradient(160deg, #ffffff 0%, #fdf7f8 100%) !important;
+	border-color: var(--sp-border) !important;
+	box-shadow: 0 18px 40px rgba(110, 15, 28, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 
 .surviplex-theme article h1,
 .surviplex-theme article h2,
 .surviplex-theme article h3,
 .surviplex-theme article h4 {
-	color: #faf2f3 !important;
+	color: #1a1a1a !important;
 }
 
 .surviplex-theme article h1 {
@@ -160,56 +158,56 @@ a {
 }
 
 .surviplex-theme article p {
-	color: #dcc9cc !important;
+	color: #333333 !important;
 }
 
 .surviplex-theme article a {
-	color: #f08a9a !important;
+	color: var(--sp-red) !important;
 }
 
 .surviplex-theme article a:hover {
-	color: #ffb3bf !important;
+	color: var(--sp-red-bright) !important;
 }
 
 .surviplex-theme article strong {
-	color: #fff2f3 !important;
+	color: #111111 !important;
 }
 
 /* Infobox */
 .surviplex-theme aside.rounded-2xl {
-	background-color: var(--sp-panel-strong) !important;
+	background-color: var(--sp-panel-soft) !important;
 	border-color: var(--sp-red) !important;
-	box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+	box-shadow: 0 16px 34px rgba(110, 15, 28, 0.1);
 }
 
 .surviplex-theme aside.rounded-2xl h2 {
-	color: #fff2f3 !important;
+	color: #1a1a1a !important;
 }
 
 .surviplex-theme aside.rounded-2xl span.text-zinc-500 {
-	color: #9d7f84 !important;
+	color: #9a7a7f !important;
 }
 
 .surviplex-theme aside.rounded-2xl span.text-zinc-200 {
-	color: #e8d3d6 !important;
+	color: #333333 !important;
 }
 
 .surviplex-theme aside.rounded-2xl div.border-b {
-	border-color: rgba(155, 18, 38, 0.3) !important;
+	border-color: var(--sp-border) !important;
 }
 
 .surviplex-theme aside.rounded-2xl > div:first-child {
-	border-color: rgba(225, 29, 60, 0.35) !important;
+	border-color: #e9b9c1 !important;
 }
 
 /* Backlinks */
 .surviplex-theme article > div.mt-8 {
-	background-color: var(--sp-panel) !important;
+	background-color: var(--sp-panel-soft) !important;
 	border-color: var(--sp-border) !important;
 }
 
 .surviplex-theme article > div.mt-8 h3 {
-	color: #faf2f3 !important;
+	color: #1a1a1a !important;
 }
 
 .surviplex-theme article > div.mt-8 a {
@@ -217,29 +215,29 @@ a {
 }
 
 .surviplex-theme article > div.mt-8 a:hover {
-	color: #ff8a9a !important;
+	color: var(--sp-red) !important;
 }
 
 /* Tags */
 .surviplex-theme article a[href*="/verse/categories/"] {
-	border-color: rgba(225, 29, 60, 0.35) !important;
-	background-color: rgba(155, 18, 38, 0.18) !important;
-	color: #f0a0ac !important;
+	border-color: rgba(155, 18, 38, 0.3) !important;
+	background-color: rgba(155, 18, 38, 0.08) !important;
+	color: var(--sp-red) !important;
 }
 
 .surviplex-theme article a[href*="/verse/categories/"]:hover {
-	background-color: rgba(225, 29, 60, 0.28) !important;
-	color: #ffd0d6 !important;
+	background-color: rgba(155, 18, 38, 0.16) !important;
+	color: var(--sp-red-bright) !important;
 }
 
 /* Mobile TOC */
 .surviplex-theme details {
-	background-color: var(--sp-panel) !important;
+	background-color: var(--sp-panel-soft) !important;
 	border-color: var(--sp-border) !important;
 }
 
 .surviplex-theme details summary {
-	color: #e8d3d6 !important;
+	color: #333333 !important;
 }
 
 .surviplex-theme details a {
@@ -247,25 +245,25 @@ a {
 }
 
 .surviplex-theme details a:hover {
-	color: #ff8a9a !important;
+	color: var(--sp-red) !important;
 }
 
 /* Footer */
 .surviplex-theme footer {
-	background: linear-gradient(180deg, #2a0509 0%, #6e0f1c 100%) !important;
-	border-color: rgba(225, 29, 60, 0.3) !important;
+	background: linear-gradient(180deg, #fff6f7 0%, #ffffff 100%) !important;
+	border-color: var(--sp-border) !important;
 }
 
 .surviplex-theme footer p,
 .surviplex-theme footer a {
-	color: #e7cdd1 !important;
+	color: #7c6267 !important;
 }
 
 /* Аудиоплеер темы */
 .surviplex-theme .surviplex-audio {
-	background-color: rgba(18, 8, 10, 0.88) !important;
-	border: 1px solid rgba(225, 29, 60, 0.3);
-	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+	background-color: rgba(255, 255, 255, 0.94) !important;
+	border: 1px solid var(--sp-border);
+	box-shadow: 0 10px 26px rgba(110, 15, 28, 0.14);
 }
 
 /* ---- Рендер заметок (markdown из Obsidian) ---- */
@@ -393,72 +391,72 @@ a {
 .surviplex-theme .article h2,
 .surviplex-theme .article h3,
 .surviplex-theme .article h4 {
-	color: #faf2f3 !important;
+	color: #1a1a1a !important;
 }
 
 .surviplex-theme .article p {
-	color: #dcc9cc !important;
+	color: #333333 !important;
 }
 
 .surviplex-theme .article a {
-	color: #f08a9a !important;
+	color: #9b1226 !important;
 }
 
 .surviplex-theme .article a:hover {
-	color: #ffb3bf !important;
+	color: #c8102e !important;
 }
 
 .surviplex-theme .article strong {
-	color: #fff2f3 !important;
+	color: #111111 !important;
 }
 
 .surviplex-theme .article li::marker {
-	color: #e56b7d !important;
+	color: #9b1226 !important;
 }
 
 .surviplex-theme .article blockquote {
 	border-color: #9b1226 !important;
-	color: #bda6aa !important;
+	color: #6b5559 !important;
 }
 
 .surviplex-theme .article code {
-	background: rgba(155, 18, 38, 0.22) !important;
-	border-color: rgba(225, 29, 60, 0.25) !important;
-	color: #ffb3bf !important;
+	background: rgba(155, 18, 38, 0.08) !important;
+	border-color: rgba(155, 18, 38, 0.18) !important;
+	color: #9b1226 !important;
 }
 
 .surviplex-theme .article pre {
-	background: #0c0507 !important;
-	border-color: rgba(155, 18, 38, 0.3) !important;
+	background: #fff6f7 !important;
+	border-color: #f0c9cf !important;
 }
 
 .surviplex-theme .article pre code {
-	color: #e8d3d6 !important;
+	color: #333333 !important;
 }
 
 .surviplex-theme .article hr {
-	border-color: rgba(155, 18, 38, 0.3) !important;
+	border-color: #f0c9cf !important;
 }
 
 .surviplex-theme .article table th,
 .surviplex-theme .article table td {
-	border-color: rgba(155, 18, 38, 0.3) !important;
+	border-color: #f0c9cf !important;
 }
 
 .surviplex-theme .article table th {
-	background: rgba(155, 18, 38, 0.18) !important;
-	color: #faf2f3 !important;
+	background: #fff1f3 !important;
+	color: #1a1a1a !important;
 }
 
-/* Glitch на тёмном фоне: свечение вместо multiply */
+/* Glitch на белом фоне */
 .surviplex-theme .glitch {
-	color: #f6eef0;
-	text-shadow: 0.5px 0 #ff334f, -0.5px 0 #00cfff;
+	color: #1a1a1a;
+	text-shadow: 0.5px 0 #9b1226, -0.5px 0 #00a6cc;
 }
 
 .surviplex-theme .glitch::before,
 .surviplex-theme .glitch::after {
-	mix-blend-mode: screen;
+	mix-blend-mode: multiply;
 }
 
 /* Fix for large article area — proper spacing and alignment */
@@ -551,10 +549,10 @@ a {
 }
 
 @keyframes sp-dust-flicker {
-	0%, 100% { opacity: 0.42; }
-	35% { opacity: 0.58; }
-	60% { opacity: 0.48; }
-	82% { opacity: 0.62; }
+	0%, 100% { opacity: 0.22; }
+	35% { opacity: 0.36; }
+	60% { opacity: 0.27; }
+	82% { opacity: 0.4; }
 }
 
 /* Молния на верхней панели — редкие резкие вспышки */

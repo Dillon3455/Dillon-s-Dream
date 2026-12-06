@@ -20,7 +20,7 @@ ARROWPLEX - Вселенная о абстрактном мире, в котор
 - 16.01.2024 — ArrowPlex выходит в Itch.io
 - 15.02.2024 — ArrowPlex Survival прекращает поддержку
 - 15.02.2024 — Новая игра: ArrowPlex Adventure
-- 20.02.2024 — Эксперимент в скором получивший название ExtraPlex:
+- 20.02.2024 — Эксперимент в скором получивший название [ExtraPlex](extraplex.md):
 	- Пост:
 		- Кажется нам скучно? Что же нас развлечет? Может быть митбой в стрелочках?)
 		- [GIF](https://media.discordapp.net/attachments/1172185738150940763/1209477924273790976/Test1.gif?ex=6aa9e3d8&is=6aa89258&hm=8ebabac3c00ae3dd3cfbb0cb1cade803e8c145968dcab9df61b64bc548bf751f&=)

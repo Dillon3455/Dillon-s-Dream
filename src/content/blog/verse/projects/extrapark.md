@@ -4,7 +4,7 @@ status: В планах
 tags:
   - Project
 ---
-EXTRAPARK — проект во вселенной [ArrowPlex](arrowplex.md), представляющий собой иную трактовку ExtraPlex.
+EXTRAPARK — проект во вселенной [ArrowPlex](arrowplex.md), представляющий собой иную трактовку [ExtraPlex](extraplex.md).
 
 Визуально игра выдержана в 8-битной стилистике, а за ориентир взята PICO-PARK.
 

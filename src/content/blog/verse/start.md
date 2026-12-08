@@ -15,4 +15,6 @@ description: Главная статья базы знаний Dillon's Dream.
 
 Проекты: [ArrowPlex](projects/arrowplex.md), [SurviPlex](projects/surviplex.md), [PENTALAND](projects/pentaland.md)
 
+Философия: [Kettlebell](philosophy/kettlebell.md)
+
 Можешь так же ознакомиться о моих [планах](plans.md)

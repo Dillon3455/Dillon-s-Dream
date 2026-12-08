@@ -17,4 +17,6 @@ description: Главная статья базы знаний Dillon's Dream.
 
 Философия: [Kettlebell](philosophy/kettlebell.md)
 
+Команды: [Dillon Games](studios/dillon-games.md), [ARWteam](studios/arwteam.md), [PTLDteam](studios/ptldteam.md), [Kettlebell Studio](studios/kettlebell-studio.md)
+
 Можешь так же ознакомиться о моих [планах](plans.md)

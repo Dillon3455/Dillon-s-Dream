@@ -2,6 +2,7 @@
 title: D-Core Labs
 type: Студия
 status: Активна
+heroImage: ../../images/d-core-labs-logo.png
 category: Студии
 tags:
   - Studio

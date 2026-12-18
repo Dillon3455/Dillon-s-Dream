@@ -1,6 +1,7 @@
 ---
 title: LoreCraft
 description: Минималистичный офлайн-редактор нарратива для игр и построения миров.
+heroImage: ../../images/lorecraft-mascot.png
 type: Проект
 status: В разработке
 category: Проекты

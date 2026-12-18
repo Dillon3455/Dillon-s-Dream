@@ -13,7 +13,7 @@ category: Студии
 | [ARWteam](arwteam.md) | Проекты вселенной ArrowPlex | Активна |
 | [PTLDteam](ptldteam.md) | PENTALAND и связанные идеи | В планах |
 | [Kettlebell Studio](kettlebell-studio.md) | Эксперименты на стыке игр и философии труда | Концепция |
-| [D-Core Labs](d-core-labs.md) | Инструменты для лора и миров | Формируется |
+| [D-Core Labs](d-core-labs.md) | LoreCraft — редактор нарратива на Rust | Активна |
 
 ## Как это устроено
 
